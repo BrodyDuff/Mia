@@ -1,0 +1,8 @@
+print "wecome to dragon slayer!"
+print "left or right?"
+var x input("> ")
+if x == "left"
+    print "you fall and lose"
+elif x == "right"
+    print "you find treasure and win!"
+endif
